@@ -10,7 +10,7 @@ Desenvolvedor Full Stack
 
 Estagiário em desenvolvimento de software, trabalhando com **Java**, **Spring Boot**, **Angular** e **PostgreSQL**. Atuo no desenvolvimento de aplicações web, APIs REST e integração com bancos de dados.
 
-Também tenho experiência em projetos pessoais com **React**, **TypeScript** e **Node.js**, utilizando ferramentas como **Docker**, **GitHub Actions** para **CI/CD** e **testes automatizados**. Conhecimentos em arquitetura monolítica, Git e metodologias ágeis (**Scrum**).
+Também tenho experiência em projetos pessoais com **React**, **TypeScript** e **Node.js**, utilizando ferramentas como **Docker**, **GitHub Actions** para **CI/CD** e **testes automatizados**. Conhecimentos em arquitetura monolítica, Git e dailies diárias.
 ## Onde me encontrar
 <p style="display: flex; gap: 10px; align-items: center;">
   <a href="https://github.com/erickdsr" target="_blank">
