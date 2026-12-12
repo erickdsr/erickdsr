@@ -74,4 +74,3 @@ Também tenho experiência em projetos pessoais com **React**, **TypeScript** e 
   <img src="https://raw.githubusercontent.com/erickdsr/erickdsr/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </p>
 
-
